@@ -1,0 +1,259 @@
+@font-face {
+    font-family: 'TolShift';
+    src: url('../fonts/ff.ttf') format('truetype');
+    font-weight: 100 900;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+#authBlock {
+    position: fixed;
+    z-index: 3;
+    inset: 0;
+    background-color: black;
+    color: white;
+    min-height: 100vh;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 100px 20px 100px 20px;
+    margin-top: 100px;
+
+    #name {
+        color: rgb(6, 12, 183);
+        font-weight: 800;
+        font-size: 40px;
+        width: 70%;
+        text-align: center;
+    }
+    #btnAllowed {
+        text-decoration: none;
+        color: white;
+        background-color: rgb(66, 174, 193);
+        padding: 8px;
+        border-radius: 9px;
+        font-size: 20px;
+        font-family: 'TolShift';
+        font-weight: 300;
+    }
+    
+}
+
+header {
+    font-family: 'TolShift', sans-serif;
+    display: flex;
+    background-color: rgb(8, 8, 95);
+    backdrop-filter: blur(7px);
+    border-bottom: 0.1px solid rgba(71, 73, 79, 0.209);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0px 4px 50px rgba(255, 255, 255, 0.884);
+    #textLogotype {
+        color: white;
+        font-size: 25px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        margin-left: 20px;
+        width: fit-content;
+        font-weight: 760;
+    }
+
+    #menuNavigation {
+        color: white;
+        font-size: 30px;
+        padding-top: 33px;
+        padding-left: 43px;
+    }
+}
+
+main {
+    margin-top: 105px;
+    background-color: rgb(218, 220, 247);
+    min-height: 100vh;
+}
+
+#infoP {
+    padding-top: 25px;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-bottom: 0px;
+    font-size: 20px;
+    font-family: 'TolShift';
+    font-weight: 500;
+    z-index: 1;
+}
+    
+#nameOfUser {
+    color: rgb(31, 31, 201);
+    font-weight: 700;
+}
+
+#uiPeople {
+    height: 100px;
+    width: 200px;
+    position: absolute;
+    z-index: 2;
+    margin-top: -80px;
+    margin-left: 160px;
+}
+
+#navAss {
+    background-color: rgba(42, 42, 42, 0.633);
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    font-size: 30px;
+    position: fixed;
+    top: 105px;
+    left: 0px;
+    z-index: 3;
+    backdrop-filter: blur(4px);
+    padding-top: 30px;
+    gap: 0.1px;
+
+/* Настройка плавности отображения/скрытия навигационного меню */
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.4s ease 0.2s, visibility 0.4s ease 0.2s;
+}
+
+#navAss.open {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+#mainPage {
+    text-decoration: none;
+    font-family: 'TolShift', sans-serif;
+    color: rgb(28, 39, 165);
+    font-weight: 700;
+    border: 0.1px solid rgba(0, 0, 0, 0.117);
+    background-color: rgba(255, 255, 255, 0.762);
+    backdrop-filter: blur(1px);
+    padding: 10px;
+}
+
+#newsPage {
+    text-decoration: none;
+    font-family: 'TolShift', sans-serif;
+    color: rgb(28, 39, 165);
+    font-weight: 700;
+    border: 0.1px solid rgba(0, 0, 0, 0.117);
+    background-color: rgba(255, 255, 255, 0.762);
+    backdrop-filter: blur(1px);
+    padding: 10px;
+}
+
+#gradePage {
+    text-decoration: none;
+    font-family: 'TolShift', sans-serif;
+    color: rgb(28, 39, 165);
+    font-weight: 700;
+    border: 0.1px solid rgba(0, 0, 0, 0.037);
+    background-color: rgba(255, 255, 255, 0.762);
+    backdrop-filter: blur(1px);
+    padding: 10px;
+}
+
+#contactPage {
+    text-decoration: none;
+    font-family: 'TolShift', sans-serif;
+    color: rgb(28, 39, 165);
+    font-weight: 700;
+    border: 0px solid rgba(0, 0, 0, 0.117);
+    background-color: rgba(255, 255, 255, 0.762);
+    backdrop-filter: blur(1px);
+    padding: 10px;
+}
+
+.blockInDiv {
+    .searchInformation {
+        font-size: 20px;
+        width: 67%;
+        display: inline;
+        margin-left: 39px;
+    }
+    
+    .searchBtn {
+        text-decoration: none;
+        font-size: 50px; 
+        position: absolute;
+        margin-top: -23.5px;
+        margin-left: 16px;
+    }
+    #pre {
+        margin-left: 39px;
+        margin-top: 10px;
+        color: rgb(91, 91, 91);
+    }
+}
+
+.allPostNews {
+    margin: 40px 39px 20px 39px;
+    font-family: 'TolShift', sans-serif;
+    border: 0.1px solid rgba(143, 143, 143, 0.473);
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.25);
+    box-shadow: 0px 4px 9px rgba(0, 0, 0, 0.463);
+    
+    .nameTiTle {
+        font-size: 27px;
+        margin-bottom: 2px;
+    }
+
+    .dateTiTle {
+        color: rgb(49, 47, 47);
+        margin-bottom: 15px;
+    }
+
+    .containerNewsMain {
+        font-size: 18px;
+    }
+}
+
+
+@media (width < 350px) {
+    #smallScreenAlert {
+        display: block !important;
+        position: absolute;
+        color: white;
+        font-family: 'TolShift', sans-serif;
+        z-index: 100000;
+        min-height: 100vh;
+        max-height: 100vh;
+        left: 0;
+        top: 0;
+        font-size: 20px;
+        text-align: center;
+        padding-top: 260px;
+        background-color: black;
+    }
+}
+
+@media (width > 450px) {
+    #bigScreenAlert {
+        display: block !important;
+        position: absolute;
+        color: white;
+        font-family: 'TolShift', sans-serif;
+        z-index: 100000;
+        min-height: 100vh;
+        min-width: 270vh;
+        left: 0;
+        top: 0;
+        font-size: 25px;
+        padding-top: 260px;
+        background-color: black;
+        padding-left: 40px;
+    }
+}
