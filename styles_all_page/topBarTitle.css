@@ -1,0 +1,24 @@
+@font-face {
+    font-family: 'AllSave';
+    src: url(hello.ttf);
+    font-style: normal;
+    font-weight: 100 900;
+}
+
+
+header {
+    background-color: rgba(255, 255, 255, 0.473);
+    position: fixed;
+    z-index: 10;
+    left: 0;
+    top: 0;
+    margin: 0px auto 0;
+    width: 99.3%;
+    font-size: 22px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    backdrop-filter: blur(9px);
+    padding-left: 10px;
+    font-family: 'AllSave', sans-serif;
+    font-weight: 700;
+}

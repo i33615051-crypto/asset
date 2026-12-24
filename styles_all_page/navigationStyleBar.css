@@ -1,0 +1,98 @@
+@font-face {
+    font-family: 'AllSave';
+    src: url(hello.ttf);
+    font-style: normal;
+    font-weight: 100 900;
+}
+
+.navigationBarBottom {
+    border: 2.7px solid rgba(255, 255, 255, 0.344);
+    border-radius: 24px;
+    position: fixed;
+    left: 20px;
+    right: 20px;
+    bottom: 5px;
+    background-color: rgba(240, 240, 240, 0.695);
+    backdrop-filter: blur(6px);
+    z-index: 10;
+    font-family: 'AllSave', sans-serif;
+    
+}
+
+.navigationBarBottom > .one, .two, .three, .four, .five, .six {
+    display: inline-block;
+    text-decoration: none;
+    padding: 9px 2px 9px 2px;
+    bottom: 0;
+    color: rgb(0, 0, 0);
+    
+    #textNavBtn1 {
+        font-size: 12px;
+        margin-left: 19.6px;
+        font-weight: 900;
+    }
+
+    #textNavBtn2 {
+        font-size: 12px;
+        margin-left: 6px;
+        font-weight: 900;
+    }
+
+    #textNavBtn3 {
+        font-size: 12px;
+        margin-left: 8px;
+        font-weight: 900;
+    }
+
+    #textNavBtn4 {
+        font-size: 12px;
+        margin-left: 5px;
+        font-weight: 900;
+    }
+
+    #textNavBtn5 {
+        font-size: 12px;
+        margin-left: 2px;
+        font-weight: 900;
+    }
+
+
+.mainImg {
+    width: 45px;
+    height: auto;
+    margin-left: 19px;
+    margin-bottom: 3px;
+}
+
+.newsImg {
+    width: 45px;
+    height: auto;
+    margin-bottom: 2.6px;
+    margin-left: 3px;
+}
+
+.contactImg {
+    width: 50px;
+    height: auto;
+    margin-left: 8px;
+}
+
+.sourcesImg {
+    width: 37px;
+    height: auto;
+    margin-bottom: 5px;
+    margin-left: 10px;
+}
+
+.achievementsImg {
+    width: 36px;
+    height: 47px;
+    margin-left: 10px;
+}
+}
+
+a {
+    -webkit-tap-highlight-color: transparent; /* Убирает подсветку при тапе на мобильных */
+    outline: none; /* Убирает рамку фокуса при нажатии */
+    user-select: none; /* Запрещает случайное выделение текста кнопки при долгом нажатии */
+}
