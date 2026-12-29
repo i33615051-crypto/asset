@@ -52,14 +52,21 @@
 #photoOne {
     display: block;
     margin-top: 10px;
-    width: 705px;
+    width: 230px;
     border-radius: 5px;
 }
 
 #photoTwo {
     display: block;
     margin-top: 10px;
-    width: 805px;
+    width: 240px;
+    border-radius: 5px;
+}
+
+#photoThree {
+    display: block;
+    margin-top: 10px;
+    width: 244px;
     border-radius: 5px;
 }
 
@@ -95,5 +102,29 @@
 @keyframes spin {
     to {
         transform: rotate(360deg);
+    }
+}
+
+
+@media (width >= 922px) {
+    #photoOne {
+    display: block;
+    margin-top: 10px;
+    width: 600px;
+    border-radius: 5px;
+    }
+
+    #photoTwo {
+    display: block;
+    margin-top: 10px;
+    width: 900px;
+    border-radius: 5px;
+    }
+
+    #photoThree {
+    display: block;
+    margin-top: 10px;
+    width: 900px;
+    border-radius: 5px;
     }
 }
