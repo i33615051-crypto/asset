@@ -59,3 +59,15 @@
         transform: rotate(360deg);
     }
 }
+
+
+@media (width >= 992px) {
+    #photoAuthMain {
+    width: 120px;
+    height: auto;
+    border-radius: 5%;
+    box-shadow: 0 9px 16px rgba(44, 21, 87, 0.474);
+    float: right;
+    margin-right: 0px;
+    }
+}

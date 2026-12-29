@@ -1,5 +1,3 @@
-
-
 * {
     margin: 0;
     padding: 0;
@@ -16,4 +14,34 @@ main {
     margin-bottom: 140px;
     margin-left: 15px;
     margin-right: 15px;
+} /* Общие свойства пространства, предназначенные для базового позиционирования блоков. */
+
+
+
+@media (width >= 992px) {
+    body {
+    background-color: rgb(222, 222, 222);
+    color: rgb(0, 0, 0);
+    }
+
+    main {
+    margin-top: 130px;
+    margin-bottom: 140px;
+    margin-left: 33px;
+    margin-right: 155px;
+    } /* Общие свойства пространства, предназначенные для базового позиционирования блоков. */
+
+    .blockFooterBlurInBigSize {
+    display: block;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(transparent, rgba(255, 255, 255, 0.9) 70%);
+    backdrop-filter: blur(5px);
+    mask-image: linear-gradient(transparent, black);
+    height: 50px;
+    }
 }
+
+
