@@ -49,9 +49,17 @@
     }
 }
 
-#newVerPhoto {
-    margin-top: 20px;
-    width: 245px;
+#photoOne {
+    display: block;
+    margin-top: 10px;
+    width: 705px;
+    border-radius: 5px;
+}
+
+#photoTwo {
+    display: block;
+    margin-top: 10px;
+    width: 805px;
     border-radius: 5px;
 }
 
