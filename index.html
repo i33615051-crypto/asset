@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, max-scale=0.1, user-scalable=no">
+    <link rel="stylesheet" href="styles_all_page/stylePositionPageAssetWar.css">
+    <link rel="stylesheet" href="styles_all_page/navigationStyleBar.css">
+    <link rel="stylesheet" href="styles_all_page/topBarTitle.css">
+    <link rel="stylesheet" href="styles/index.css">
+    <link rel="stylesheet" href="styles_all_page/sizeInScreenMin.css">
+    <link rel="stylesheet" href="styles_all_page/notificationPolitical.css">
+
+    <!-- Yandex.Metrika counter -->
+    <script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=116261274', 'ym');
+
+    ym(116261274, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+    </script>
+    <noscript><div><img src="https://mc.yandex.ru/watch/116261274" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+    <!-- /Yandex.Metrika counter -->
+
+    <title>Главная страница</title>
+</head>
+<body>
+    <div id="pageLoader" class="page-loader active">
+        <div class="spinner"></div>
+    </div>
+
+    <header>
+        Официальный сайт<br> 
+        ИЛЬИ ЮРЬЕВИЧА
+    </header>
+
+    <h4 class="notAllowedSize" hidden>
+        Разрешение экрана не поддерживается! 
+        Просим вас перейти на ресурс с устройством,<br>
+        разрешение дисплея которого актуально в настоящее время.
+    </h4>
+
+    <h4 class="notAllowedSizeSeen" hidden>
+        К сожалению, ваше разрешение экрана больше не поддерживается! 
+        Просим вас перейти на ресурс с устройством,<br>
+        разрешение дисплея которого актуально в настоящее время.
+    </h4>
+
+    <div id="policyOverlay" hidden>
+    <div class="notificationOnSite">
+        <h3 id="textForLable">Пользуясь сайтом, настоящим вы подтверждаете согласие на обработку
+            персональных данных и соглашаетесь с политикой работы сайта.<br><br>
+            *Скачать документацию можно по кнопке ниже.<br>
+            <a href="doc/hel.docx" download="Документация ilya31.site.docx">
+                <img class="document" src="img/word-image.png" alt="Скачать">
+            </a>
+        </h3>
+        <div class="policyButtons">
+            <button id="acceptBtn">Принять</button>
+            <button id="declineBtn">Отклонить</button>
+        </div>
+        </div>
+    </div>
+
+    <main>
+            <img id="photoAuthMain" src="img/Фотография_1.png" alt="" srcset="">
+
+        <h4 id="helloMessage">
+            Приветсвую вас!<br> 
+            Вы находитесь на официальном сайте Ильи Юрьевича.<br><br>
+            ① На главной странице вы получите приветственное сообщение;<br><br>② на странице постов — свежие публикации и новости;<br><br>③ на странице контактов — данные для связи и сотрудничества;<br><br>④ на странице ресурсов — продукты, которые выпускаю лично;<br><br>⑤ на странице портфолио — достижения и награды. <br><br><br>
+            <b>Принципы работы ресурса:</b><br><br>
+            - Корректность<br>- Безопасность<br>- Доступность<br>- Утилитарность
+
+        </h4>
+        
+
+    </main>
+
+    <footer>
+        <div class="navigationBarBottom">
+            <a class="one" href="#"><img class="mainImg" src="img_in_navBar/main.svg" alt="-"><h1 id="textNavBtn1">Главная</h1></a>
+            <a class="two" href="post.html"><img class="newsImg" src="img_in_navBar/news.svg" alt="-"><h1 id="textNavBtn2">Посты</h1></a>
+            <a class="three" href="contact.html"><img class="contactImg" src="img_in_navBar/contact.svg" alt="-"><h1 id="textNavBtn3">Контакты</h1></a>
+            <a class="four" href="sources.html"><img class="sourcesImg" src="img_in_navBar/sources.svg" alt="-"><h1 id="textNavBtn4">Ресурсы</h1></a>
+            <a class="five" href="achievements.html"><img class="achievementsImg" src="img_in_navBar/achievements.svg" alt="-"><h1 id="textNavBtn5">Портф-ио</h1></a>
+        </div>
+    </footer>
+
+    <div class="blockFooterBlurInBigSize" hidden>
+       ㅤ
+    </div>
+    <script src="scripts_all_page/downloadScreen.js"></script>
+    <script src="scripts_all_page/notificationForPolitical.js"></script>
+</body>
+</html>

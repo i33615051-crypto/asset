@@ -1,0 +1,32 @@
+@media (width < 229px) {
+    main, .navigationBarBottom, header {
+    display: none;
+    }  
+    
+    .notAllowedSize {
+        display: block;
+        font-family: 'AllSave', sans-serif;
+        text-align: center;
+        font-weight: 250;
+        margin: 150px auto 0;
+        padding: 10px;
+    }
+} /* Разрешение, которое не поддерживается (очень узкие экраны). */
+
+
+@media (width < 370px) {
+    main, .navigationBarBottom {
+    display: none;
+    }
+
+    .notAllowedSizeSeen {
+        display: block;
+        font-family: 'AllSave', sans-serif;
+        text-align: center;
+        font-weight: 250;
+        margin: 150px auto 0;
+        padding: 10px;
+    }    
+} /* Разрешение, которое отныне не поддерживается (узкие экраны + шапка сайта, но без навигации!). */
+
+

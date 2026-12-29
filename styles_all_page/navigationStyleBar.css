@@ -1,0 +1,673 @@
+@font-face {
+    font-family: 'AllSave';
+    src: url(hello.ttf);
+    font-style: normal;
+    font-weight: 100 900;
+}
+
+.navigationBarBottom {
+    border: 2.7px solid rgba(255, 255, 255, 0.177);
+    border-radius: 24px;
+    position: fixed;
+    left: 20px;
+    right: 20px;
+    bottom: 5px;
+    background-color: rgba(240, 240, 240, 0.695);
+    backdrop-filter: blur(10px);
+    z-index: 10;
+    font-family: 'AllSave', sans-serif;
+    
+}
+
+.navigationBarBottom > .one, .two, .three, .four, .five, .six {
+    display: inline-block;
+    text-decoration: none;
+    padding: 9px 2px 9px 2px;
+    bottom: 0;
+    color: rgb(0, 0, 0);
+}    
+
+.mainImg {
+    width: 45px;
+    height: auto;
+    margin-left: 26px;
+    margin-bottom: 2.6px;
+}
+
+.newsImg {
+    width: 45px;
+    height: auto;
+    margin-bottom: 2.6px;
+    margin-left: 5px;
+}
+
+.contactImg {
+    width: 50px;
+    height: auto;
+    margin-left: 2px;
+}
+
+.sourcesImg {
+    width: 37px;
+    height: auto;
+    margin-bottom: 6.2px;
+    margin-left: 6px;
+}
+
+.achievementsImg {
+    width: 38px;
+    height: 49px;
+    margin-left: 10px;
+}
+
+
+a {
+    -webkit-tap-highlight-color: transparent; /* Убирает подсветку при тапе на мобильных */
+    outline: none; /* Убирает рамку фокуса при нажатии */
+    user-select: none; /* Запрещает случайное выделение текста кнопки при долгом нажатии */
+}
+
+
+
+/* Настройка панели навигации при других разрешениях. */
+@media (width >= 370px) {
+
+    #textNavBtn1 {
+        display: none;
+    }
+
+    #textNavBtn2 {
+        display: none;
+    }
+
+    #textNavBtn3 {
+        display: none;
+    }
+
+    #textNavBtn4 {
+        display: none;
+    }
+
+    #textNavBtn5 {
+        display: none;
+    }
+
+
+.mainImg {
+    width: 45px;
+    height: auto;
+    margin-left: 16px;
+    margin-bottom: 2.6px;
+}
+
+.newsImg {
+    width: 45px;
+    height: auto;
+    margin-bottom: 2.6px;
+    margin-left: 10px;
+}
+
+.contactImg {
+    width: 50px;
+    height: auto;
+    margin-left: 4px;
+}
+
+.sourcesImg {
+    width: 37px;
+    height: auto;
+    margin-bottom: 6.2px;
+    margin-left: 12px;
+}
+
+.achievementsImg {
+    width: 38px;
+    height: 49px;
+    margin-left: 11px;
+}
+
+    
+}
+
+
+@media (width >= 390px) {
+
+    #textNavBtn1 {
+        display: none;
+    }
+
+    #textNavBtn2 {
+        display: none;
+    }
+
+    #textNavBtn3 {
+        display: none;
+    }
+
+    #textNavBtn4 {
+        display: none;
+    }
+
+    #textNavBtn5 {
+        display: none;
+    }
+
+
+.mainImg {
+    width: 45px;
+    height: auto;
+    margin-left: 28px;
+    margin-bottom: 2.6px;
+}
+
+.newsImg {
+    width: 45px;
+    height: auto;
+    margin-bottom: 2.6px;
+    margin-left: 10px;
+}
+
+.contactImg {
+    width: 50px;
+    height: auto;
+    margin-left: 4px;
+}
+
+.sourcesImg {
+    width: 37px;
+    height: auto;
+    margin-bottom: 6.2px;
+    margin-left: 12px;
+}
+
+.achievementsImg {
+    width: 38px;
+    height: 49px;
+    margin-left: 11px;
+}
+
+    
+}
+
+
+@media (width >= 410px) {
+
+    #textNavBtn1 {
+        display: none;
+    }
+
+    #textNavBtn2 {
+        display: none;
+    }
+
+    #textNavBtn3 {
+        display: none;
+    }
+
+    #textNavBtn4 {
+        display: none;
+    }
+
+    #textNavBtn5 {
+        display: none;
+    }
+
+
+.mainImg {
+    width: 45px;
+    height: auto;
+    margin-left: 35px;
+    margin-bottom: 2.6px;
+}
+
+.newsImg {
+    width: 45px;
+    height: auto;
+    margin-bottom: 2.6px;
+    margin-left: 10px;
+}
+
+.contactImg {
+    width: 50px;
+    height: auto;
+    margin-left: 4px;
+}
+
+.sourcesImg {
+    width: 37px;
+    height: auto;
+    margin-bottom: 6.2px;
+    margin-left: 12px;
+}
+
+.achievementsImg {
+    width: 38px;
+    height: 49px;
+    margin-left: 11px;
+}
+
+    
+}
+
+
+
+
+@media (width >= 415px) {
+
+    #textNavBtn1 {
+        display: block;
+        font-size: 10px;
+        margin-left: 35.9px;
+        font-weight: 900;
+    }
+
+    #textNavBtn2 {
+        display: block;
+        font-size: 10px;
+        margin-left: 13px;
+        font-weight: 900;
+    }
+
+    #textNavBtn3 {
+        display: block;
+        font-size: 10px;
+        margin-left: 4px;
+        font-weight: 900;
+    }
+
+    #textNavBtn4 {
+        display: block;
+        font-size: 10px;
+        margin-left: 7px;
+        font-weight: 900;
+    }
+
+    #textNavBtn5 {
+        display: block;
+        font-size: 10px;
+        margin-left: 7px;
+        font-weight: 900;
+    }
+
+
+.mainImg {
+    width: 45px;
+    height: auto;
+    margin-left: 36px;
+    margin-bottom: 2.6px;
+}
+
+.newsImg {
+    width: 45px;
+    height: auto;
+    margin-bottom: 2.6px;
+    margin-left: 10px;
+}
+
+.contactImg {
+    width: 50px;
+    height: auto;
+    margin-left: 4px;
+}
+
+.sourcesImg {
+    width: 37px;
+    height: auto;
+    margin-bottom: 6.2px;
+    margin-left: 12px;
+}
+
+.achievementsImg {
+    width: 38px;
+    height: 49px;
+    margin-left: 11px;
+}
+
+    
+}
+
+
+@media (width >= 430px) {
+
+    #textNavBtn1 {
+        display: block;
+        font-size: 10px;
+        margin-left: 35.9px;
+        font-weight: 900;
+    }
+
+    #textNavBtn2 {
+        display: block;
+        font-size: 10px;
+        margin-left: 13px;
+        font-weight: 900;
+    }
+
+    #textNavBtn3 {
+        display: block;
+        font-size: 10px;
+        margin-left: 4px;
+        font-weight: 900;
+    }
+
+    #textNavBtn4 {
+        display: block;
+        font-size: 10px;
+        margin-left: 7px;
+        font-weight: 900;
+    }
+
+    #textNavBtn5 {
+        display: block;
+        font-size: 10px;
+        margin-left: 7px;
+        font-weight: 900;
+    }
+
+
+.mainImg {
+    width: 45px;
+    height: auto;
+    margin-left: 36px;
+    margin-bottom: 2.6px;
+}
+
+.newsImg {
+    width: 45px;
+    height: auto;
+    margin-bottom: 2.6px;
+    margin-left: 10px;
+}
+
+.contactImg {
+    width: 50px;
+    height: auto;
+    margin-left: 4px;
+}
+
+.sourcesImg {
+    width: 37px;
+    height: auto;
+    margin-bottom: 6.2px;
+    margin-left: 12px;
+}
+
+.achievementsImg {
+    width: 38px;
+    height: 49px;
+    margin-left: 11px;
+}
+
+    
+}
+
+
+
+@media (width >= 460px) {
+
+    #textNavBtn1 {
+        display: none;
+    }
+
+    #textNavBtn2 {
+        display: none;
+    }
+
+    #textNavBtn3 {
+        display: none;
+    }
+
+    #textNavBtn4 {
+        display: none;
+    }
+
+    #textNavBtn5 {
+        display: none;
+    }
+
+
+.mainImg {
+    width: 53px;
+    height: auto;
+    margin-left: 37px;
+    margin-bottom: 2.6px;
+}
+
+.newsImg {
+    width: 54px;
+    height: auto;
+    margin-bottom: 1.6px;
+    margin-left: 10px;
+}
+
+.contactImg {
+    width: 58.7px;
+    height: auto;
+    margin-left: 4px;
+}
+
+.sourcesImg {
+    width: 46px;
+    height: auto;
+    margin-bottom: 6.2px;
+    margin-left: 12px;
+}
+
+.achievementsImg {
+    width: 67px;
+    height: 49px;
+    margin-left: 5px;
+    margin-bottom: 4.7px;
+}
+
+    
+}
+
+
+@media (width >= 490px) {
+
+    #textNavBtn1 {
+        display: none;
+    }
+
+    #textNavBtn2 {
+        display: none;
+    }
+
+    #textNavBtn3 {
+        display: none;
+    }
+
+    #textNavBtn4 {
+        display: none;
+    }
+
+    #textNavBtn5 {
+        display: none;
+    }
+
+
+.mainImg {
+    width: 53px;
+    height: auto;
+    margin-left: 50px;
+    margin-bottom: 2.6px;
+}
+
+.newsImg {
+    width: 54px;
+    height: auto;
+    margin-bottom: 1.6px;
+    margin-left: 10px;
+}
+
+.contactImg {
+    width: 58.7px;
+    height: auto;
+    margin-left: 4px;
+}
+
+.sourcesImg {
+    width: 46px;
+    height: auto;
+    margin-bottom: 6.2px;
+    margin-left: 12px;
+}
+
+.achievementsImg {
+    width: 67px;
+    height: 49px;
+    margin-left: 5px;
+    margin-bottom: 4.7px;
+}
+
+    
+}
+
+
+
+@media (width >= 550px) {
+
+    #textNavBtn1 {
+        display: none;
+    }
+
+    #textNavBtn2 {
+        display: none;
+    }
+
+    #textNavBtn3 {
+        display: none;
+    }
+
+    #textNavBtn4 {
+        display: none;
+    }
+
+    #textNavBtn5 {
+        display: none;
+    }
+
+
+.mainImg {
+    width: 60px;
+    height: auto;
+    margin-left: 40px;
+    margin-bottom: 2.6px;
+}
+
+.newsImg {
+    width: 63px;
+    height: auto;
+    margin-bottom: 1.6px;
+    margin-left: 20px;
+}
+
+.contactImg {
+    width: 68.7px;
+    height: auto;
+    margin-left: 20px;
+}
+
+.sourcesImg {
+    width: 54px;
+    height: auto;
+    margin-bottom: 7.2px;
+    margin-left: 23px;
+}
+
+.achievementsImg {
+    width: 67px;
+    height: 59px;
+    margin-left: 15px;
+    margin-bottom: 4.7px;
+}
+}
+
+
+
+@media (width >= 992px) {
+    
+    .navigationBarBottom {
+    box-shadow: 0 0 24px 10px rgba(0, 0, 0, 0.124);
+    border-radius: 20px;
+    position: fixed;
+    padding-left: 6px;
+    padding-right: 6px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    bottom: 44px;
+    background-color: rgba(240, 240, 240, 0.456);
+    backdrop-filter: blur(6px);
+    z-index: 10;
+    font-family: 'AllSave', sans-serif;
+    width: fit-content;
+    left: auto;
+    right: 14px;
+    }
+
+    .navigationBarBottom > .one, .two, .three, .four, .five, .six {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    }    
+
+    #textNavBtn1 {
+        display: none;
+    }
+
+    #textNavBtn2 {
+        display: none;
+    }
+
+    #textNavBtn3 {
+        display: none;
+    }
+
+    #textNavBtn4 {
+        display: none;
+    }
+
+    #textNavBtn5 {
+        display: none;
+    }
+
+
+    .mainImg {
+    width: 40px;
+    height: auto;
+    margin-left: 9px;
+    opacity: 0.7;
+    }
+
+    .newsImg {
+    width: 40px;
+    height: auto;
+    margin-left: 10px;
+    opacity: 0.75;
+    }
+
+    .contactImg {
+    width: 45.7px;
+    height: auto;
+    margin-left: 6px;
+    opacity: 0.7;
+    }
+
+    .sourcesImg {
+    width: 35px;
+    height: auto;
+    margin-left: 13px;
+    padding-right: 10px;
+    opacity: 0.7;
+    }
+
+    .achievementsImg {
+    width: 43px;
+    height: auto;
+    margin-left: 9px;
+    opacity: 0.9;
+    margin-bottom: -3px;
+    }
+}
