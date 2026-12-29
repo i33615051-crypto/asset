@@ -1,0 +1,46 @@
+@font-face {
+    font-family: 'AllSave';
+    src: url('../fonts/hello.ttf') format('truetype');
+    font-style: normal;
+    font-weight: 100 900;
+}
+
+
+header {
+    background-color: rgba(255, 255, 255, 0.752);
+    position: fixed;
+    z-index: 10;
+    left: 0;
+    top: 0;
+    margin: 0px auto 0;
+    width: 99.3%;
+    font-size: 22px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    backdrop-filter: blur(15px);
+    padding-left: 10px;
+    font-family: 'AllSave', sans-serif;
+    font-weight: 720;
+} /* Свойства для шапки сайта. */
+
+
+
+@media (width >= 992px) {
+    header {
+    background-color: rgba(255, 255, 255, 0.752);
+    position: fixed;
+    z-index: 10;
+    left: 0;
+    top: 0;
+    margin: 0px auto 0;
+    width: 99.3%;
+    font-size: 25px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    backdrop-filter: blur(12px);
+    padding-left: 25px;
+    font-family: 'AllSave', sans-serif;
+    font-weight: 560;
+    } /* Свойства для шапки сайта. */
+}
+
