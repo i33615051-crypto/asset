@@ -12,29 +12,45 @@
 }
 
 .blockInDiv {
+    background-color: rgba(255, 255, 255, 0.975);
+    position: fixed;
+    z-index: 1000;
+    width: 70%;
+    padding-top: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    border-radius: 15px;
+    margin-left: 20.5px;
+    bottom: 90px;
+    box-shadow: 0px 4px 30px rgba(217, 154, 246, 0.126);
+    backdrop-filter: blur(4px);
+    
     .searchInformation {
         font-size: 20px;
         width: 67%;
         display: inline;
-        margin-left: 39px;
+        text-align: center;
+        border-radius: 20px;
+        border: 1.7px dotted black;
     }
     
     .searchBtn {
         text-decoration: none;
-        font-size: 50px; 
+        font-size: 45px; 
         position: absolute;
-        margin-top: -23.5px;
+        z-index: 10;
+        margin-top: -22.2px;
         margin-left: 16px;
     }
     #pre {
-        margin-left: 39px;
-        margin-top: 10px;
-        color: rgb(91, 91, 91);
+        margin-top: 5px;
+        color: rgb(95, 95, 95);
     }
 }
 
 .allPostNews {
-    margin: 40px 39px 20px 39px;
+    margin: 40px 10px 20px 10px;
     font-family: 'TolShift', sans-serif;
     border: 0.1px solid rgba(143, 143, 143, 0.473);
     padding: 10px;
@@ -43,7 +59,7 @@
     box-shadow: 0px 4px 9px rgba(0, 0, 0, 0.463);
     
     .nameTiTle {
-        font-size: 27px;
+        font-size: 26px;
         margin-bottom: 2px;
     }
 
@@ -57,21 +73,21 @@
     }
 }
 
-#photoOne {
+#photoOne {               /* Свойства для фотографий, которые есть в постах!!! */
     display: block;
     margin-top: 10px;
     width: 230px;
     border-radius: 5px;
 }
 
-#photoTwo {
+#photoTwo {               /* Свойства для фотографий, которые есть в постах!!! */
     display: block;
     margin-top: 10px;
     width: 240px;
     border-radius: 5px;
 }
 
-#photoThree {
+#photoThree {             /* Свойства для фотографий, которые есть в постах!!! */
     display: block;
     margin-top: 10px;
     width: 244px;
@@ -114,7 +130,7 @@
 }
 
 
-@media (width >= 922px) {
+@media (width >= 922px) {   /* Медиа-запрос для десктопа! */
     #photoOne {
     display: block;
     margin-top: 10px;
@@ -135,4 +151,39 @@
     width: 900px;
     border-radius: 5px;
     }
+
+
+    .blockInDiv {
+    
+    position: static; /* Возвращает блок в обычный поток на свое место в HTML */
+    bottom: auto;     /* Сбрасывает привязку к низу экрана */
+    z-index: auto;    /* Убирает наложение поверх других элементов */
+    width: auto;      /* Или задайте нужную ширину для ПК, например 100% или 500px */
+    margin-left: 10px;
+    width: 40%;
+    background-color: rgba(255, 255, 255, 0.712);
+    backdrop-filter: blur(8px);
+
+    .searchInformation {
+        font-size: 20px;
+        display: inline;
+        border-radius: 10px;
+        border: 1px solid black;
+    }
+    
+    .searchBtn {
+        text-decoration: none;
+        font-size: 45px; 
+        position: absolute;
+        z-index: 10;
+        margin-top: -22.2px;
+        margin-left: 112px;
+        margin-top: -1px;
+
+    }
+    #pre {
+        margin-top: 5px;
+        color: rgb(95, 95, 95);
+    }
+}
 }
